@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         locale: "en_US",
         images: [
             {
-                url: "https://olawale-portfolio.vercel.app/images/ola.jpg",
+                url: "https://olawale-portfolio.vercel.app/images/Ola.png",
                 width: 1200,
                 height: 630,
                 alt: "Olawale Portfolio",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
         description:
             "Discover the portfolio of a passionate full‑stack developer specializing in modern web technologies.",
         creator: "@your_twitter_handle",
-        images: ["https://olawale-portfolio.vercel.app/images/ola.jpg"],
+        images: ["https://olawale-portfolio.vercel.app/images/Ola.png"],
     },
     icons: {
         icon: "/favicon.ico",
